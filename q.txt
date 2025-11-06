@@ -1,0 +1,16 @@
+1. variables are store the givin value in java script.
+
+2. - let ka use karke jab variable banate tab us variable ko hum let likhke vapis use nahi kar sakte uske bina hum usko use kar 
+     sakte let naye version me aya hei.
+   - var ka use hum let ki tarah bhi kar sakte hei or var likhke hum age use us program jo variable use kiya tha var likhte uska 
+     bhi use kar sakte hei or pehle consolelog likhe or var niche banaya ho tab java script automatic var ko upar la deti hei
+     var is hoisted.
+   - const likh ke variable ka use hum ek hi baar kar sakte.
+
+3. == check value and === check variable ,
+   == check condition and === strongly check condition . 
+
+6. normal function apne aap retrun nahi kart jab arrow function apne aap return kar sakta hei,
+   normal function me this uske parant ko refer karta hei jab arrow function me this apne window ko refer karta hei 
+
+7 retrun me hum kuch return kar sakte hei or break me hum program ko berak kar sakte hei

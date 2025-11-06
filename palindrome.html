@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="ans">ans :</h1>
+</body>
+<script>
+    let palindrome = "madam";
+
+    let reversed = palindrome.split("").reverse().join("");
+
+    if (reversed === palindrome) {
+        document.getElementById("ans").innerHTML="it is a palindrome ...";
+    } else {
+         document.getElementById("ans").innerHTML="it is not a palindrome ..."
+    }
+</script>
+
+</html>
